@@ -1,0 +1,1 @@
+Schéma présentant le compte-titres, divisé en deux compartiments : un compartiment libre, associé à un compte espèces libre, et un compartiment piloté, associé à un compte espèces de gestion. Les deux compartiments sont reliés à leurs comptes espèces respectifs par des flèches bidirectionnelles.
